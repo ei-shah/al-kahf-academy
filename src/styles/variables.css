@@ -1,0 +1,36 @@
+:root {
+  /* Core Brand Palette */
+  --color-forest: #123D35;
+  --color-forest-dark: #0C2A24;
+  --color-forest-light: #1B5248;
+  --color-navy: #183B63;
+  --color-navy-dark: #102946;
+  --color-ivory: #F7F5EC;
+  --color-ivory-dark: #EDE9DA;
+  --color-gold: #C5A66B;
+  --color-gold-light: #D8BE8B;
+  --color-white: #FFFFFF;
+  --color-body: #34423E;
+  --color-muted: #5C6B66;
+  --color-border: rgba(18, 61, 53, 0.12);
+
+  /* Typography */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --section-py: 5.5rem;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 16px rgba(18, 61, 53, 0.06);
+  --shadow-md: 0 12px 32px rgba(18, 61, 53, 0.09);
+  --shadow-lg: 0 20px 48px rgba(18, 61, 53, 0.14);
+
+  /* Transitions */
+  --transition-fast: 0.22s ease;
+  --transition-base: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
